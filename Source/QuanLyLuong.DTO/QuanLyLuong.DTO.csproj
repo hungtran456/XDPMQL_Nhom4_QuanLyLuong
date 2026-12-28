@@ -37,7 +37,10 @@
   <ItemGroup>
     <Compile Include="BangLuongDTO.cs" />
     <Compile Include="ChiTietBangLuongDTO.cs" />
+    <Compile Include="ChucVuDTO.cs" />
     <Compile Include="KyLuongDTO.cs" />
+    <Compile Include="NhanVienDTO.cs" />
+    <Compile Include="PhongBanDTO.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
