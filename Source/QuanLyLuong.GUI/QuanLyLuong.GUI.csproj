@@ -45,6 +45,12 @@
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormKiemTraKetNoi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormKiemTraKetNoi.Designer.cs">
+      <DependentUpon>FormKiemTraKetNoi.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
